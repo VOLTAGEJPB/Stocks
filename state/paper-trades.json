@@ -8,10 +8,6 @@
       "entryDate": "2026-11-24T22:55:09.539Z",
       "entryMomentum": 65
     },
-    "AMC": {
-      "entryDate": "2026-11-25T22:09:08.645Z",
-      "entryMomentum": 71
-    },
     "GME": {
       "entryDate": "2026-12-01T03:34:40.432Z",
       "entryMomentum": 71
@@ -2049,13 +2045,21 @@
       "exitDate": "2026-11-27T21:49:07.162Z",
       "returnPct": 3.13,
       "exitReason": "Held 10+ days"
+    },
+    {
+      "sym": "AMC",
+      "name": "AMC Entertainment",
+      "entryDate": "2026-11-25T22:09:08.645Z",
+      "exitDate": "2026-12-02T11:35:32.834Z",
+      "returnPct": -6.32,
+      "exitReason": "Stop-loss hit (-6%)"
     }
   ],
   "stats": {
-    "totalTrades": 254,
+    "totalTrades": 255,
     "wins": 101,
-    "winRatePct": 39.8,
-    "avgReturnPct": -0.13,
-    "netProfitUsd": -318.1
+    "winRatePct": 39.6,
+    "avgReturnPct": -0.15,
+    "netProfitUsd": -381.3
   }
 }
