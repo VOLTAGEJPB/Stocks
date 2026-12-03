@@ -4,13 +4,21 @@
       "entryDate": "2026-11-24T00:35:57.296Z",
       "entryMomentum": 72
     },
-    "AAPL": {
-      "entryDate": "2026-11-24T22:55:09.539Z",
-      "entryMomentum": 65
-    },
     "GME": {
       "entryDate": "2026-12-01T03:34:40.432Z",
       "entryMomentum": 71
+    },
+    "BAH": {
+      "entryDate": "2026-12-03T15:37:25.323Z",
+      "entryMomentum": 67
+    },
+    "AMC": {
+      "entryDate": "2026-12-03T15:37:25.323Z",
+      "entryMomentum": 70
+    },
+    "PLTR": {
+      "entryDate": "2026-12-03T15:37:25.323Z",
+      "entryMomentum": 66
     }
   },
   "closedTrades": [
@@ -2053,13 +2061,21 @@
       "exitDate": "2026-12-02T11:35:32.834Z",
       "returnPct": -6.32,
       "exitReason": "Stop-loss hit (-6%)"
+    },
+    {
+      "sym": "AAPL",
+      "name": "Apple",
+      "entryDate": "2026-11-24T22:55:09.539Z",
+      "exitDate": "2026-12-03T15:37:25.323Z",
+      "returnPct": -1.91,
+      "exitReason": "Risk Watch flagged"
     }
   ],
   "stats": {
-    "totalTrades": 255,
+    "totalTrades": 256,
     "wins": 101,
-    "winRatePct": 39.6,
-    "avgReturnPct": -0.15,
-    "netProfitUsd": -381.3
+    "winRatePct": 39.5,
+    "avgReturnPct": -0.16,
+    "netProfitUsd": -400.4
   }
 }
