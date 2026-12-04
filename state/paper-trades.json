@@ -15,6 +15,14 @@
     "TSLA": {
       "entryDate": "2026-12-04T08:52:00.213Z",
       "entryMomentum": 65
+    },
+    "PLTR": {
+      "entryDate": "2026-12-04T21:22:41.580Z",
+      "entryMomentum": 65
+    },
+    "MRNA": {
+      "entryDate": "2026-12-04T21:22:41.580Z",
+      "entryMomentum": 89
     }
   },
   "closedTrades": [
