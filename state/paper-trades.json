@@ -15,6 +15,14 @@
     "PLTR": {
       "entryDate": "2026-12-04T21:22:41.580Z",
       "entryMomentum": 65
+    },
+    "IBM": {
+      "entryDate": "2026-12-08T23:55:26.646Z",
+      "entryMomentum": 67
+    },
+    "MRNA": {
+      "entryDate": "2026-12-08T23:55:26.646Z",
+      "entryMomentum": 82
     }
   },
   "closedTrades": [
