@@ -12,17 +12,9 @@
       "entryDate": "2026-12-03T15:37:25.323Z",
       "entryMomentum": 70
     },
-    "TSLA": {
-      "entryDate": "2026-12-04T08:52:00.213Z",
-      "entryMomentum": 65
-    },
     "PLTR": {
       "entryDate": "2026-12-04T21:22:41.580Z",
       "entryMomentum": 65
-    },
-    "MRNA": {
-      "entryDate": "2026-12-04T21:22:41.580Z",
-      "entryMomentum": 89
     }
   },
   "closedTrades": [
@@ -2089,13 +2081,29 @@
       "exitDate": "2026-12-04T08:52:00.213Z",
       "returnPct": 11.25,
       "exitReason": "Risk Watch flagged"
+    },
+    {
+      "sym": "TSLA",
+      "name": "Tesla",
+      "entryDate": "2026-12-04T08:52:00.213Z",
+      "exitDate": "2026-12-08T02:47:35.996Z",
+      "returnPct": -13.08,
+      "exitReason": "Risk Watch flagged"
+    },
+    {
+      "sym": "MRNA",
+      "name": "Moderna",
+      "entryDate": "2026-12-04T21:22:41.580Z",
+      "exitDate": "2026-12-08T02:47:35.996Z",
+      "returnPct": 1.77,
+      "exitReason": "Risk Watch flagged"
     }
   ],
   "stats": {
-    "totalTrades": 258,
-    "wins": 102,
-    "winRatePct": 39.5,
-    "avgReturnPct": -0.12,
-    "netProfitUsd": -318.8
+    "totalTrades": 260,
+    "wins": 103,
+    "winRatePct": 39.6,
+    "avgReturnPct": -0.17,
+    "netProfitUsd": -431.9
   }
 }
