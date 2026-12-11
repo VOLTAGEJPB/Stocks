@@ -4,21 +4,13 @@
       "entryDate": "2026-12-03T15:37:25.323Z",
       "entryMomentum": 67
     },
-    "AMC": {
-      "entryDate": "2026-12-03T15:37:25.323Z",
-      "entryMomentum": 70
-    },
-    "PLTR": {
-      "entryDate": "2026-12-04T21:22:41.580Z",
-      "entryMomentum": 65
-    },
     "IBM": {
       "entryDate": "2026-12-08T23:55:26.646Z",
       "entryMomentum": 67
     },
-    "MRNA": {
-      "entryDate": "2026-12-08T23:55:26.646Z",
-      "entryMomentum": 82
+    "GME": {
+      "entryDate": "2026-12-11T06:24:42.967Z",
+      "entryMomentum": 65
     }
   },
   "closedTrades": [
@@ -2109,13 +2101,37 @@
       "exitDate": "2026-12-10T03:56:27.184Z",
       "returnPct": -1.79,
       "exitReason": "Risk Watch flagged"
+    },
+    {
+      "sym": "AMC",
+      "name": "AMC Entertainment",
+      "entryDate": "2026-12-03T15:37:25.323Z",
+      "exitDate": "2026-12-11T06:24:42.967Z",
+      "returnPct": 23.1,
+      "exitReason": "Take-profit hit (+20%+)"
+    },
+    {
+      "sym": "PLTR",
+      "name": "Palantir",
+      "entryDate": "2026-12-04T21:22:41.580Z",
+      "exitDate": "2026-12-11T06:24:42.967Z",
+      "returnPct": -0.63,
+      "exitReason": "Risk Watch flagged"
+    },
+    {
+      "sym": "MRNA",
+      "name": "Moderna",
+      "entryDate": "2026-12-08T23:55:26.646Z",
+      "exitDate": "2026-12-11T06:24:42.967Z",
+      "returnPct": -9.57,
+      "exitReason": "Stop-loss hit (-6%)"
     }
   ],
   "stats": {
-    "totalTrades": 261,
-    "wins": 103,
-    "winRatePct": 39.5,
-    "avgReturnPct": -0.17,
-    "netProfitUsd": -449.8
+    "totalTrades": 264,
+    "wins": 104,
+    "winRatePct": 39.4,
+    "avgReturnPct": -0.12,
+    "netProfitUsd": -320.8
   }
 }
