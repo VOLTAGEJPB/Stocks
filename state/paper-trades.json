@@ -8,9 +8,17 @@
       "entryDate": "2026-12-08T23:55:26.646Z",
       "entryMomentum": 67
     },
-    "GME": {
-      "entryDate": "2026-12-11T06:24:42.967Z",
-      "entryMomentum": 65
+    "AMC": {
+      "entryDate": "2026-12-12T06:22:20.362Z",
+      "entryMomentum": 92
+    },
+    "PLTR": {
+      "entryDate": "2026-12-12T06:22:20.362Z",
+      "entryMomentum": 66
+    },
+    "MRNA": {
+      "entryDate": "2026-12-12T06:22:20.362Z",
+      "entryMomentum": 73
     }
   },
   "closedTrades": [
@@ -2125,13 +2133,21 @@
       "exitDate": "2026-12-11T06:24:42.967Z",
       "returnPct": -9.57,
       "exitReason": "Stop-loss hit (-6%)"
+    },
+    {
+      "sym": "GME",
+      "name": "GameStop",
+      "entryDate": "2026-12-11T06:24:42.967Z",
+      "exitDate": "2026-12-12T06:22:20.362Z",
+      "returnPct": -5.44,
+      "exitReason": "Risk Watch flagged"
     }
   ],
   "stats": {
-    "totalTrades": 264,
+    "totalTrades": 265,
     "wins": 104,
-    "winRatePct": 39.4,
-    "avgReturnPct": -0.12,
-    "netProfitUsd": -320.8
+    "winRatePct": 39.2,
+    "avgReturnPct": -0.14,
+    "netProfitUsd": -375.2
   }
 }
