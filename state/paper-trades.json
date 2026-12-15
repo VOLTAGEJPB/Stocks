@@ -1,9 +1,5 @@
 {
   "openPositions": {
-    "BAH": {
-      "entryDate": "2026-12-03T15:37:25.323Z",
-      "entryMomentum": 67
-    },
     "IBM": {
       "entryDate": "2026-12-08T23:55:26.646Z",
       "entryMomentum": 67
@@ -2141,13 +2137,21 @@
       "exitDate": "2026-12-12T06:22:20.362Z",
       "returnPct": -5.44,
       "exitReason": "Risk Watch flagged"
+    },
+    {
+      "sym": "BAH",
+      "name": "Booz Allen Hamilton",
+      "entryDate": "2026-12-03T15:37:25.323Z",
+      "exitDate": "2026-12-15T10:34:29.562Z",
+      "returnPct": 8.34,
+      "exitReason": "Held 10+ days"
     }
   ],
   "stats": {
-    "totalTrades": 265,
-    "wins": 104,
-    "winRatePct": 39.2,
-    "avgReturnPct": -0.14,
-    "netProfitUsd": -375.2
+    "totalTrades": 266,
+    "wins": 105,
+    "winRatePct": 39.5,
+    "avgReturnPct": -0.11,
+    "netProfitUsd": -291.8
   }
 }

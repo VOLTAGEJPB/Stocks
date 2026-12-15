@@ -4,34 +4,34 @@
     "flagged": false,
     "lastAlertAt": null,
     "lastSeverity": null,
-    "lastNegCount": 1
+    "lastNegCount": 0
   },
   "IBM": {
     "seen": true,
     "flagged": false,
     "lastAlertAt": null,
     "lastSeverity": null,
-    "lastNegCount": 2
+    "lastNegCount": 3
   },
   "SKHY": {
     "seen": true,
     "flagged": true,
-    "lastAlertAt": "2026-12-12T06:22:20.362Z",
-    "lastSeverity": 71,
-    "lastNegCount": 7
+    "lastAlertAt": "2026-12-15T10:34:29.562Z",
+    "lastSeverity": 74,
+    "lastNegCount": 2
   },
   "MU": {
     "seen": true,
-    "flagged": true,
-    "lastAlertAt": "2026-12-11T06:24:42.967Z",
-    "lastSeverity": 62,
-    "lastNegCount": 7
+    "flagged": false,
+    "lastAlertAt": null,
+    "lastSeverity": null,
+    "lastNegCount": 3
   },
   "LRCX": {
     "seen": true,
     "flagged": true,
-    "lastAlertAt": "2026-12-11T06:24:42.967Z",
-    "lastSeverity": 59,
+    "lastAlertAt": "2026-12-15T10:34:29.562Z",
+    "lastSeverity": 74,
     "lastNegCount": 5
   },
   "BAH": {
@@ -53,21 +53,21 @@
     "flagged": false,
     "lastAlertAt": null,
     "lastSeverity": null,
-    "lastNegCount": 1
+    "lastNegCount": 0
   },
   "NVDA": {
     "seen": true,
-    "flagged": true,
-    "lastAlertAt": "2026-12-11T06:24:42.967Z",
-    "lastSeverity": 88,
-    "lastNegCount": 5
+    "flagged": false,
+    "lastAlertAt": null,
+    "lastSeverity": null,
+    "lastNegCount": 3
   },
   "AAPL": {
     "seen": true,
     "flagged": false,
     "lastAlertAt": null,
     "lastSeverity": null,
-    "lastNegCount": 3
+    "lastNegCount": 1
   },
   "MSFT": {
     "seen": true,
@@ -78,10 +78,10 @@
   },
   "GOOGL": {
     "seen": true,
-    "flagged": true,
-    "lastAlertAt": "2026-12-11T06:24:42.967Z",
-    "lastSeverity": 65,
-    "lastNegCount": 3
+    "flagged": false,
+    "lastAlertAt": null,
+    "lastSeverity": null,
+    "lastNegCount": 0
   },
   "AMZN": {
     "seen": true,
@@ -95,112 +95,112 @@
     "flagged": false,
     "lastAlertAt": null,
     "lastSeverity": null,
-    "lastNegCount": 2
+    "lastNegCount": 1
   },
   "AMD": {
     "seen": true,
     "flagged": true,
-    "lastAlertAt": "2026-12-11T06:24:42.967Z",
-    "lastSeverity": 80,
-    "lastNegCount": 5
+    "lastAlertAt": "2026-12-15T10:34:29.562Z",
+    "lastSeverity": 66,
+    "lastNegCount": 4
   },
   "INTC": {
     "seen": true,
     "flagged": true,
-    "lastAlertAt": "2026-12-11T06:24:42.967Z",
-    "lastSeverity": 88,
-    "lastNegCount": 2
+    "lastAlertAt": "2026-12-15T10:34:29.562Z",
+    "lastSeverity": 74,
+    "lastNegCount": 4
   },
   "AVGO": {
+    "seen": true,
+    "flagged": true,
+    "lastAlertAt": "2026-12-15T10:34:29.562Z",
+    "lastSeverity": 49,
+    "lastNegCount": 4
+  },
+  "ARM": {
     "seen": true,
     "flagged": false,
     "lastAlertAt": null,
     "lastSeverity": null,
-    "lastNegCount": 2
-  },
-  "ARM": {
-    "seen": true,
-    "flagged": true,
-    "lastAlertAt": "2026-12-11T06:24:42.967Z",
-    "lastSeverity": 89,
-    "lastNegCount": 13
+    "lastNegCount": 4
   },
   "SMCI": {
     "seen": true,
     "flagged": true,
-    "lastAlertAt": "2026-12-11T06:24:42.967Z",
-    "lastSeverity": 87,
-    "lastNegCount": 6
-  },
-  "TSM": {
-    "seen": true,
-    "flagged": true,
-    "lastAlertAt": "2026-12-12T06:22:20.362Z",
-    "lastSeverity": 75,
-    "lastNegCount": 6
-  },
-  "PLTR": {
-    "seen": true,
-    "flagged": true,
-    "lastAlertAt": "2026-12-12T06:22:20.362Z",
-    "lastSeverity": 62,
-    "lastNegCount": 9
-  },
-  "COIN": {
-    "seen": true,
-    "flagged": true,
-    "lastAlertAt": "2026-12-12T06:22:20.362Z",
-    "lastSeverity": 72,
-    "lastNegCount": 6
-  },
-  "MSTR": {
-    "seen": true,
-    "flagged": true,
-    "lastAlertAt": "2026-12-12T06:22:20.362Z",
-    "lastSeverity": 85,
+    "lastAlertAt": "2026-12-15T10:34:29.562Z",
+    "lastSeverity": 83,
     "lastNegCount": 7
   },
-  "RIVN": {
-    "seen": true,
-    "flagged": true,
-    "lastAlertAt": "2026-12-12T06:22:20.362Z",
-    "lastSeverity": 79,
-    "lastNegCount": 6
-  },
-  "LCID": {
+  "TSM": {
     "seen": true,
     "flagged": false,
     "lastAlertAt": null,
     "lastSeverity": null,
+    "lastNegCount": 2
+  },
+  "PLTR": {
+    "seen": true,
+    "flagged": false,
+    "lastAlertAt": null,
+    "lastSeverity": null,
+    "lastNegCount": 6
+  },
+  "COIN": {
+    "seen": true,
+    "flagged": false,
+    "lastAlertAt": null,
+    "lastSeverity": null,
+    "lastNegCount": 4
+  },
+  "MSTR": {
+    "seen": true,
+    "flagged": false,
+    "lastAlertAt": null,
+    "lastSeverity": null,
+    "lastNegCount": 5
+  },
+  "RIVN": {
+    "seen": true,
+    "flagged": false,
+    "lastAlertAt": null,
+    "lastSeverity": null,
+    "lastNegCount": 1
+  },
+  "LCID": {
+    "seen": true,
+    "flagged": true,
+    "lastAlertAt": "2026-12-15T10:34:29.562Z",
+    "lastSeverity": 70,
     "lastNegCount": 3
   },
   "GME": {
     "seen": true,
     "flagged": true,
-    "lastAlertAt": "2026-12-12T06:22:20.362Z",
+    "lastAlertAt": "2026-12-15T10:34:29.562Z",
     "lastSeverity": 79,
-    "lastNegCount": 11
+    "lastNegCount": 6
   },
   "MRNA": {
     "seen": true,
     "flagged": false,
     "lastAlertAt": null,
     "lastSeverity": null,
-    "lastNegCount": 3
+    "lastNegCount": 2
   },
   "PFE": {
     "seen": true,
     "flagged": false,
     "lastAlertAt": null,
     "lastSeverity": null,
-    "lastNegCount": 3
+    "lastNegCount": 0
   },
   "UAL": {
     "seen": true,
     "flagged": false,
     "lastAlertAt": null,
     "lastSeverity": null,
-    "lastNegCount": 2
+    "lastNegCount": 3
   },
   "OXY": {
     "seen": true,
@@ -212,8 +212,8 @@
   "APLD": {
     "seen": true,
     "flagged": true,
-    "lastAlertAt": "2026-12-11T06:24:42.967Z",
-    "lastSeverity": 83,
-    "lastNegCount": 8
+    "lastAlertAt": "2026-12-15T10:34:29.562Z",
+    "lastSeverity": 89,
+    "lastNegCount": 10
   }
 }
