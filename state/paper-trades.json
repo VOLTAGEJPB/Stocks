@@ -1,9 +1,5 @@
 {
   "openPositions": {
-    "AMC": {
-      "entryDate": "2026-12-12T06:22:20.362Z",
-      "entryMomentum": 92
-    },
     "PLTR": {
       "entryDate": "2026-12-12T06:22:20.362Z",
       "entryMomentum": 66
@@ -11,6 +7,10 @@
     "BAH": {
       "entryDate": "2026-12-16T06:20:03.430Z",
       "entryMomentum": 81
+    },
+    "MRNA": {
+      "entryDate": "2026-12-16T21:31:10.947Z",
+      "entryMomentum": 69
     }
   },
   "closedTrades": [
@@ -2157,13 +2157,21 @@
       "exitDate": "2026-12-16T06:20:03.430Z",
       "returnPct": -7.02,
       "exitReason": "Stop-loss hit (-6%)"
+    },
+    {
+      "sym": "AMC",
+      "name": "AMC Entertainment",
+      "entryDate": "2026-12-12T06:22:20.362Z",
+      "exitDate": "2026-12-16T21:31:10.947Z",
+      "returnPct": -9.33,
+      "exitReason": "Risk Watch flagged"
     }
   ],
   "stats": {
-    "totalTrades": 268,
+    "totalTrades": 269,
     "wins": 105,
-    "winRatePct": 39.2,
-    "avgReturnPct": -0.16,
-    "netProfitUsd": -431
+    "winRatePct": 39,
+    "avgReturnPct": -0.19,
+    "netProfitUsd": -524.3
   }
 }
