@@ -1,9 +1,5 @@
 {
   "openPositions": {
-    "IBM": {
-      "entryDate": "2026-12-08T23:55:26.646Z",
-      "entryMomentum": 67
-    },
     "AMC": {
       "entryDate": "2026-12-12T06:22:20.362Z",
       "entryMomentum": 92
@@ -12,9 +8,9 @@
       "entryDate": "2026-12-12T06:22:20.362Z",
       "entryMomentum": 66
     },
-    "MRNA": {
-      "entryDate": "2026-12-12T06:22:20.362Z",
-      "entryMomentum": 73
+    "BAH": {
+      "entryDate": "2026-12-16T06:20:03.430Z",
+      "entryMomentum": 81
     }
   },
   "closedTrades": [
@@ -2145,13 +2141,29 @@
       "exitDate": "2026-12-15T10:34:29.562Z",
       "returnPct": 8.34,
       "exitReason": "Held 10+ days"
+    },
+    {
+      "sym": "IBM",
+      "name": "IBM",
+      "entryDate": "2026-12-08T23:55:26.646Z",
+      "exitDate": "2026-12-16T06:20:03.430Z",
+      "returnPct": -6.9,
+      "exitReason": "Stop-loss hit (-6%)"
+    },
+    {
+      "sym": "MRNA",
+      "name": "Moderna",
+      "entryDate": "2026-12-12T06:22:20.362Z",
+      "exitDate": "2026-12-16T06:20:03.430Z",
+      "returnPct": -7.02,
+      "exitReason": "Stop-loss hit (-6%)"
     }
   ],
   "stats": {
-    "totalTrades": 266,
+    "totalTrades": 268,
     "wins": 105,
-    "winRatePct": 39.5,
-    "avgReturnPct": -0.11,
-    "netProfitUsd": -291.8
+    "winRatePct": 39.2,
+    "avgReturnPct": -0.16,
+    "netProfitUsd": -431
   }
 }
