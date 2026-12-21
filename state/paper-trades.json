@@ -15,6 +15,18 @@
     "PLTR": {
       "entryDate": "2026-12-18T21:49:58.020Z",
       "entryMomentum": 73
+    },
+    "IBM": {
+      "entryDate": "2026-12-21T21:27:51.252Z",
+      "entryMomentum": 66
+    },
+    "META": {
+      "entryDate": "2026-12-21T21:27:51.252Z",
+      "entryMomentum": 70
+    },
+    "AVGO": {
+      "entryDate": "2026-12-21T21:27:51.252Z",
+      "entryMomentum": 70
     }
   },
   "closedTrades": [
