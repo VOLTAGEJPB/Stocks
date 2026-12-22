@@ -11,28 +11,28 @@
     "flagged": false,
     "lastAlertAt": null,
     "lastSeverity": null,
-    "lastNegCount": 4
+    "lastNegCount": 3
   },
   "SKHY": {
-    "seen": true,
-    "flagged": true,
-    "lastAlertAt": "2026-12-21T21:27:51.252Z",
-    "lastSeverity": 67,
-    "lastNegCount": 4
-  },
-  "MU": {
     "seen": true,
     "flagged": false,
     "lastAlertAt": null,
     "lastSeverity": null,
-    "lastNegCount": 2
+    "lastNegCount": 3
+  },
+  "MU": {
+    "seen": true,
+    "flagged": true,
+    "lastAlertAt": "2026-12-22T19:49:14.092Z",
+    "lastSeverity": 48,
+    "lastNegCount": 4
   },
   "LRCX": {
     "seen": true,
     "flagged": false,
     "lastAlertAt": null,
     "lastSeverity": null,
-    "lastNegCount": 3
+    "lastNegCount": 1
   },
   "BAH": {
     "seen": true,
@@ -43,9 +43,9 @@
   },
   "DNA": {
     "seen": true,
-    "flagged": false,
-    "lastAlertAt": null,
-    "lastSeverity": null,
+    "flagged": true,
+    "lastAlertAt": "2026-12-22T19:49:14.092Z",
+    "lastSeverity": 63,
     "lastNegCount": 0
   },
   "AMC": {
@@ -57,38 +57,38 @@
   },
   "NVDA": {
     "seen": true,
-    "flagged": false,
-    "lastAlertAt": null,
-    "lastSeverity": null,
-    "lastNegCount": 2
+    "flagged": true,
+    "lastAlertAt": "2026-12-22T19:49:14.092Z",
+    "lastSeverity": 80,
+    "lastNegCount": 5
   },
   "AAPL": {
     "seen": true,
     "flagged": false,
     "lastAlertAt": null,
     "lastSeverity": null,
-    "lastNegCount": 4
+    "lastNegCount": 1
   },
   "MSFT": {
     "seen": true,
     "flagged": false,
     "lastAlertAt": null,
     "lastSeverity": null,
-    "lastNegCount": 3
+    "lastNegCount": 4
   },
   "GOOGL": {
     "seen": true,
-    "flagged": false,
-    "lastAlertAt": null,
-    "lastSeverity": null,
-    "lastNegCount": 1
+    "flagged": true,
+    "lastAlertAt": "2026-12-22T19:49:14.092Z",
+    "lastSeverity": 50,
+    "lastNegCount": 4
   },
   "AMZN": {
     "seen": true,
     "flagged": false,
     "lastAlertAt": null,
     "lastSeverity": null,
-    "lastNegCount": 0
+    "lastNegCount": 1
   },
   "META": {
     "seen": true,
@@ -106,17 +106,17 @@
   },
   "INTC": {
     "seen": true,
-    "flagged": true,
-    "lastAlertAt": "2026-12-21T21:27:51.252Z",
-    "lastSeverity": 64,
+    "flagged": false,
+    "lastAlertAt": null,
+    "lastSeverity": null,
     "lastNegCount": 5
   },
   "AVGO": {
     "seen": true,
-    "flagged": false,
-    "lastAlertAt": null,
-    "lastSeverity": null,
-    "lastNegCount": 1
+    "flagged": true,
+    "lastAlertAt": "2026-12-22T19:49:14.092Z",
+    "lastSeverity": 61,
+    "lastNegCount": 4
   },
   "ARM": {
     "seen": true,
@@ -130,35 +130,35 @@
     "flagged": true,
     "lastAlertAt": "2026-12-21T21:27:51.252Z",
     "lastSeverity": 61,
-    "lastNegCount": 7
+    "lastNegCount": 6
   },
   "TSM": {
     "seen": true,
     "flagged": false,
     "lastAlertAt": null,
     "lastSeverity": null,
-    "lastNegCount": 1
+    "lastNegCount": 0
   },
   "PLTR": {
     "seen": true,
     "flagged": false,
     "lastAlertAt": null,
     "lastSeverity": null,
-    "lastNegCount": 1
+    "lastNegCount": 0
   },
   "COIN": {
+    "seen": true,
+    "flagged": true,
+    "lastAlertAt": "2026-12-22T19:49:14.092Z",
+    "lastSeverity": 84,
+    "lastNegCount": 6
+  },
+  "MSTR": {
     "seen": true,
     "flagged": false,
     "lastAlertAt": null,
     "lastSeverity": null,
-    "lastNegCount": 2
-  },
-  "MSTR": {
-    "seen": true,
-    "flagged": true,
-    "lastAlertAt": "2026-12-21T21:27:51.252Z",
-    "lastSeverity": 82,
-    "lastNegCount": 5
+    "lastNegCount": 3
   },
   "RIVN": {
     "seen": true,
@@ -186,7 +186,7 @@
     "flagged": false,
     "lastAlertAt": null,
     "lastSeverity": null,
-    "lastNegCount": 0
+    "lastNegCount": 1
   },
   "PFE": {
     "seen": true,
@@ -211,9 +211,9 @@
   },
   "APLD": {
     "seen": true,
-    "flagged": true,
-    "lastAlertAt": "2026-12-21T21:27:51.252Z",
-    "lastSeverity": 51,
-    "lastNegCount": 3
+    "flagged": false,
+    "lastAlertAt": null,
+    "lastSeverity": null,
+    "lastNegCount": 4
   }
 }
