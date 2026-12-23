@@ -20,9 +20,13 @@
       "entryDate": "2026-12-23T00:10:49.015Z",
       "entryMomentum": 65
     },
-    "AVGO": {
-      "entryDate": "2026-12-23T00:10:49.015Z",
-      "entryMomentum": 67
+    "PLTR": {
+      "entryDate": "2026-12-23T23:49:30.305Z",
+      "entryMomentum": 87
+    },
+    "MRNA": {
+      "entryDate": "2026-12-23T23:49:30.305Z",
+      "entryMomentum": 85
     }
   },
   "closedTrades": [
@@ -2209,13 +2213,21 @@
       "exitDate": "2026-12-23T19:28:02.643Z",
       "returnPct": -1.32,
       "exitReason": "Risk Watch flagged"
+    },
+    {
+      "sym": "AVGO",
+      "name": "Broadcom",
+      "entryDate": "2026-12-23T00:10:49.015Z",
+      "exitDate": "2026-12-23T23:49:30.305Z",
+      "returnPct": 4.13,
+      "exitReason": "Risk Watch flagged"
     }
   ],
   "stats": {
-    "totalTrades": 273,
-    "wins": 108,
-    "winRatePct": 39.6,
-    "avgReturnPct": -0.15,
-    "netProfitUsd": -399.7
+    "totalTrades": 274,
+    "wins": 109,
+    "winRatePct": 39.8,
+    "avgReturnPct": -0.13,
+    "netProfitUsd": -358.4
   }
 }
