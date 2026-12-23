@@ -4,17 +4,9 @@
       "entryDate": "2026-12-16T06:20:03.430Z",
       "entryMomentum": 81
     },
-    "MRNA": {
-      "entryDate": "2026-12-16T21:31:10.947Z",
-      "entryMomentum": 69
-    },
     "AMC": {
       "entryDate": "2026-12-17T18:13:06.752Z",
       "entryMomentum": 93
-    },
-    "PLTR": {
-      "entryDate": "2026-12-18T21:49:58.020Z",
-      "entryMomentum": 73
     },
     "IBM": {
       "entryDate": "2026-12-21T21:27:51.252Z",
@@ -2201,13 +2193,29 @@
       "exitDate": "2026-12-22T19:49:14.092Z",
       "returnPct": 1.44,
       "exitReason": "Risk Watch flagged"
+    },
+    {
+      "sym": "PLTR",
+      "name": "Palantir",
+      "entryDate": "2026-12-18T21:49:58.020Z",
+      "exitDate": "2026-12-23T19:28:02.643Z",
+      "returnPct": 0.01,
+      "exitReason": "Risk Watch flagged"
+    },
+    {
+      "sym": "MRNA",
+      "name": "Moderna",
+      "entryDate": "2026-12-16T21:31:10.947Z",
+      "exitDate": "2026-12-23T19:28:02.643Z",
+      "returnPct": -1.32,
+      "exitReason": "Risk Watch flagged"
     }
   ],
   "stats": {
-    "totalTrades": 271,
-    "wins": 107,
-    "winRatePct": 39.5,
-    "avgReturnPct": -0.14,
-    "netProfitUsd": -386.6
+    "totalTrades": 273,
+    "wins": 108,
+    "winRatePct": 39.6,
+    "avgReturnPct": -0.15,
+    "netProfitUsd": -399.7
   }
 }
