@@ -15,9 +15,9 @@
   },
   "SKHY": {
     "seen": true,
-    "flagged": true,
-    "lastAlertAt": "2026-12-24T19:24:43.073Z",
-    "lastSeverity": 64,
+    "flagged": false,
+    "lastAlertAt": null,
+    "lastSeverity": null,
     "lastNegCount": 3
   },
   "MU": {
@@ -25,7 +25,7 @@
     "flagged": false,
     "lastAlertAt": null,
     "lastSeverity": null,
-    "lastNegCount": 1
+    "lastNegCount": 2
   },
   "LRCX": {
     "seen": true,
@@ -60,14 +60,14 @@
     "flagged": false,
     "lastAlertAt": null,
     "lastSeverity": null,
-    "lastNegCount": 3
+    "lastNegCount": 4
   },
   "AAPL": {
     "seen": true,
     "flagged": false,
     "lastAlertAt": null,
     "lastSeverity": null,
-    "lastNegCount": 1
+    "lastNegCount": 2
   },
   "MSFT": {
     "seen": true,
@@ -81,7 +81,7 @@
     "flagged": false,
     "lastAlertAt": null,
     "lastSeverity": null,
-    "lastNegCount": 0
+    "lastNegCount": 1
   },
   "AMZN": {
     "seen": true,
@@ -106,9 +106,9 @@
   },
   "INTC": {
     "seen": true,
-    "flagged": true,
-    "lastAlertAt": "2026-12-24T19:24:43.073Z",
-    "lastSeverity": 65,
+    "flagged": false,
+    "lastAlertAt": null,
+    "lastSeverity": null,
     "lastNegCount": 2
   },
   "AVGO": {
@@ -116,7 +116,7 @@
     "flagged": false,
     "lastAlertAt": null,
     "lastSeverity": null,
-    "lastNegCount": 2
+    "lastNegCount": 3
   },
   "ARM": {
     "seen": true,
@@ -135,8 +135,8 @@
   "TSM": {
     "seen": true,
     "flagged": true,
-    "lastAlertAt": "2026-12-23T19:28:02.643Z",
-    "lastSeverity": 62,
+    "lastAlertAt": "2026-12-24T23:40:34.105Z",
+    "lastSeverity": 67,
     "lastNegCount": 3
   },
   "PLTR": {
@@ -212,8 +212,8 @@
   "APLD": {
     "seen": true,
     "flagged": true,
-    "lastAlertAt": "2026-12-23T19:28:02.643Z",
-    "lastSeverity": 76,
+    "lastAlertAt": "2026-12-24T23:40:34.105Z",
+    "lastSeverity": 71,
     "lastNegCount": 5
   }
 }
