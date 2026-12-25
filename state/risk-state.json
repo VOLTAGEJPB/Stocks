@@ -57,10 +57,10 @@
   },
   "NVDA": {
     "seen": true,
-    "flagged": false,
-    "lastAlertAt": null,
-    "lastSeverity": null,
-    "lastNegCount": 1
+    "flagged": true,
+    "lastAlertAt": "2026-12-25T23:30:02.487Z",
+    "lastSeverity": 69,
+    "lastNegCount": 4
   },
   "AAPL": {
     "seen": true,
@@ -71,10 +71,10 @@
   },
   "MSFT": {
     "seen": true,
-    "flagged": false,
-    "lastAlertAt": null,
-    "lastSeverity": null,
-    "lastNegCount": 1
+    "flagged": true,
+    "lastAlertAt": "2026-12-25T23:30:02.487Z",
+    "lastSeverity": 54,
+    "lastNegCount": 3
   },
   "GOOGL": {
     "seen": true,
@@ -85,23 +85,23 @@
   },
   "AMZN": {
     "seen": true,
-    "flagged": true,
-    "lastAlertAt": "2026-12-25T19:12:09.790Z",
-    "lastSeverity": 49,
-    "lastNegCount": 4
+    "flagged": false,
+    "lastAlertAt": null,
+    "lastSeverity": null,
+    "lastNegCount": 3
   },
   "META": {
     "seen": true,
     "flagged": false,
     "lastAlertAt": null,
     "lastSeverity": null,
-    "lastNegCount": 2
+    "lastNegCount": 3
   },
   "AMD": {
     "seen": true,
-    "flagged": true,
-    "lastAlertAt": "2026-12-25T19:12:09.790Z",
-    "lastSeverity": 56,
+    "flagged": false,
+    "lastAlertAt": null,
+    "lastSeverity": null,
     "lastNegCount": 4
   },
   "INTC": {
@@ -120,9 +120,9 @@
   },
   "ARM": {
     "seen": true,
-    "flagged": false,
-    "lastAlertAt": null,
-    "lastSeverity": null,
+    "flagged": true,
+    "lastAlertAt": "2026-12-25T23:30:02.487Z",
+    "lastSeverity": 65,
     "lastNegCount": 4
   },
   "SMCI": {
