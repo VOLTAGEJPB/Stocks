@@ -16,10 +16,6 @@
       "entryDate": "2026-12-21T21:27:51.252Z",
       "entryMomentum": 70
     },
-    "AMZN": {
-      "entryDate": "2026-12-23T00:10:49.015Z",
-      "entryMomentum": 65
-    },
     "PLTR": {
       "entryDate": "2026-12-23T23:49:30.305Z",
       "entryMomentum": 87
@@ -2221,13 +2217,21 @@
       "exitDate": "2026-12-23T23:49:30.305Z",
       "returnPct": 4.13,
       "exitReason": "Risk Watch flagged"
+    },
+    {
+      "sym": "AMZN",
+      "name": "Amazon",
+      "entryDate": "2026-12-23T00:10:49.015Z",
+      "exitDate": "2026-12-25T19:12:09.790Z",
+      "returnPct": 0.87,
+      "exitReason": "Risk Watch flagged"
     }
   ],
   "stats": {
-    "totalTrades": 274,
-    "wins": 109,
-    "winRatePct": 39.8,
+    "totalTrades": 275,
+    "wins": 110,
+    "winRatePct": 40,
     "avgReturnPct": -0.13,
-    "netProfitUsd": -358.4
+    "netProfitUsd": -349.7
   }
 }
