@@ -1,13 +1,5 @@
 {
   "openPositions": {
-    "BAH": {
-      "entryDate": "2026-12-16T06:20:03.430Z",
-      "entryMomentum": 81
-    },
-    "AMC": {
-      "entryDate": "2026-12-17T18:13:06.752Z",
-      "entryMomentum": 93
-    },
     "IBM": {
       "entryDate": "2026-12-21T21:27:51.252Z",
       "entryMomentum": 66
@@ -20,9 +12,13 @@
       "entryDate": "2026-12-23T23:49:30.305Z",
       "entryMomentum": 87
     },
-    "MRNA": {
-      "entryDate": "2026-12-23T23:49:30.305Z",
-      "entryMomentum": 85
+    "AMZN": {
+      "entryDate": "2026-12-28T23:12:08.875Z",
+      "entryMomentum": 66
+    },
+    "AVGO": {
+      "entryDate": "2026-12-28T23:12:08.875Z",
+      "entryMomentum": 66
     }
   },
   "closedTrades": [
@@ -2225,13 +2221,37 @@
       "exitDate": "2026-12-25T19:12:09.790Z",
       "returnPct": 0.87,
       "exitReason": "Risk Watch flagged"
+    },
+    {
+      "sym": "BAH",
+      "name": "Booz Allen Hamilton",
+      "entryDate": "2026-12-16T06:20:03.430Z",
+      "exitDate": "2026-12-28T23:12:08.875Z",
+      "returnPct": 3.62,
+      "exitReason": "Held 10+ days"
+    },
+    {
+      "sym": "AMC",
+      "name": "AMC Entertainment",
+      "entryDate": "2026-12-17T18:13:06.752Z",
+      "exitDate": "2026-12-28T23:12:08.875Z",
+      "returnPct": 2.73,
+      "exitReason": "Held 10+ days"
+    },
+    {
+      "sym": "MRNA",
+      "name": "Moderna",
+      "entryDate": "2026-12-23T23:49:30.305Z",
+      "exitDate": "2026-12-28T23:12:08.875Z",
+      "returnPct": -8.06,
+      "exitReason": "Stop-loss hit (-6%)"
     }
   ],
   "stats": {
-    "totalTrades": 275,
-    "wins": 110,
-    "winRatePct": 40,
+    "totalTrades": 278,
+    "wins": 112,
+    "winRatePct": 40.3,
     "avgReturnPct": -0.13,
-    "netProfitUsd": -349.7
+    "netProfitUsd": -366.8
   }
 }
