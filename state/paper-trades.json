@@ -24,10 +24,6 @@
       "entryDate": "2026-12-30T01:46:10.859Z",
       "entryMomentum": 65
     },
-    "META": {
-      "entryDate": "2026-12-30T01:46:10.859Z",
-      "entryMomentum": 65
-    },
     "PLTR": {
       "entryDate": "2026-12-30T01:46:10.859Z",
       "entryMomentum": 78
@@ -2281,13 +2277,21 @@
       "exitDate": "2026-12-29T20:38:12.721Z",
       "returnPct": -0.49,
       "exitReason": "Risk Watch flagged"
+    },
+    {
+      "sym": "META",
+      "name": "Meta Platforms",
+      "entryDate": "2026-12-30T01:46:10.859Z",
+      "exitDate": "2026-12-30T20:03:43.035Z",
+      "returnPct": -2.75,
+      "exitReason": "Risk Watch flagged"
     }
   ],
   "stats": {
-    "totalTrades": 281,
+    "totalTrades": 282,
     "wins": 113,
-    "winRatePct": 40.2,
-    "avgReturnPct": -0.14,
-    "netProfitUsd": -382.1
+    "winRatePct": 40.1,
+    "avgReturnPct": -0.15,
+    "netProfitUsd": -409.6
   }
 }
