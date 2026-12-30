@@ -19,6 +19,18 @@
     "MRNA": {
       "entryDate": "2026-12-29T20:38:12.721Z",
       "entryMomentum": 84
+    },
+    "AMZN": {
+      "entryDate": "2026-12-30T01:46:10.859Z",
+      "entryMomentum": 65
+    },
+    "META": {
+      "entryDate": "2026-12-30T01:46:10.859Z",
+      "entryMomentum": 65
+    },
+    "PLTR": {
+      "entryDate": "2026-12-30T01:46:10.859Z",
+      "entryMomentum": 78
     }
   },
   "closedTrades": [
