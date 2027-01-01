@@ -1,9 +1,5 @@
 {
   "openPositions": {
-    "IBM": {
-      "entryDate": "2026-12-21T21:27:51.252Z",
-      "entryMomentum": 66
-    },
     "AVGO": {
       "entryDate": "2026-12-28T23:12:08.875Z",
       "entryMomentum": 66
@@ -2285,13 +2281,21 @@
       "exitDate": "2026-12-30T20:03:43.035Z",
       "returnPct": -2.75,
       "exitReason": "Risk Watch flagged"
+    },
+    {
+      "sym": "IBM",
+      "name": "IBM",
+      "entryDate": "2026-12-21T21:27:51.252Z",
+      "exitDate": "2027-01-01T01:30:19.158Z",
+      "returnPct": -0.76,
+      "exitReason": "Held 10+ days"
     }
   ],
   "stats": {
-    "totalTrades": 282,
+    "totalTrades": 283,
     "wins": 113,
-    "winRatePct": 40.1,
+    "winRatePct": 39.9,
     "avgReturnPct": -0.15,
-    "netProfitUsd": -409.6
+    "netProfitUsd": -417.2
   }
 }
